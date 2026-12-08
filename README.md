@@ -13,7 +13,7 @@
 
 ## شنو تحتاج
 - **Claude Code**: من تطبيق Claude افتح تبويب **Code**، أو من الترمنال.
-- أو **claude.ai**: نزّل الملفات كـ zip وارفعها من Settings ← Capabilities ← Skills.
+- أو **claude.ai**: نزّل الملفات كـ zip وارف��ها من Settings ← Capabilities ← Skills.
 
 ## التثبيت (دقيقة وحدة)
 **الطريقة الأسهل:** افتح Claude Code واكتب له:
@@ -47,7 +47,7 @@ git clone https://github.com/saoudphotos/reel-8-blocks ~/.claude/skills/reel-8-b
 ---
 
 ## English
-A Claude skill that writes short-video / Reel scripts on the 8-block retention structure: **Hook → Lead → Body → Open Loop → Body → Open Loop → Body → CTA**. It writes in your own dialect and style (give it an old script or one of your videos), rewrites existing scripts or other people's reels onto the structure, and audits a script for missing blocks. Includes a fill-in template (`assets/template.md`) and a worked example (`references/example.md`).
+A Claude skill that writes short-video / Reel scripts on the 8-block retention structure: **Hook → Lead → Body → Open Loop → Body → Open Loop → Body → CTA**. It writes in your own voice and can also rewrite or review existing scripts.
 
 **Install**
 ```bash
@@ -55,4 +55,4 @@ git clone https://github.com/saoudphotos/reel-8-blocks ~/.claude/skills/reel-8-b
 ```
 Then start a new Claude Code session and say: "write me a reel script about <topic>".
 
-Made by [@saoudalajme](https://instagram.com/saoudalajme) · MIT License
+Made by [@saoudalajme](https://instagram.com/saoudalajme) · [Instagram: @axe_.3](https://www.instagram.com/axe_.3/) · MIT License
